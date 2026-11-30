@@ -1,6 +1,6 @@
 {
 "v": 2,
-"updated": "2026-11-23",
+"updated": "2026-11-30",
 "note": "Facts and links only, from each board's own site. Built by scripts/catalogue/build.py.",
 "boards": [
 {
@@ -3129,11 +3129,11 @@
 "code": "0417",
 "level": "igcse",
 "url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-information-and-communication-technology-0417/",
-"papers": 6,
-"files": 14,
+"papers": 8,
+"files": 18,
 "years": [
 2023,
-2024
+2027
 ]
 },
 {
