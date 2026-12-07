@@ -1,6 +1,6 @@
 {
 "v": 2,
-"updated": "2026-11-30",
+"updated": "2026-12-07",
 "note": "Facts and links only, from each board's own site. Built by scripts/catalogue/build.py.",
 "boards": [
 {
@@ -1358,21 +1358,6 @@
 "years": []
 },
 {
-"id": "aqa-8658",
-"board": "aqa",
-"qualification": "GCSE",
-"subject": "French",
-"code": "8658",
-"level": "gcse",
-"url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes",
-"papers": 42,
-"files": 130,
-"years": [
-2020,
-2025
-]
-},
-{
 "id": "aqa-8035",
 "board": "aqa",
 "qualification": "GCSE",
@@ -1382,21 +1367,6 @@
 "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes",
 "papers": 19,
 "files": 72,
-"years": [
-2020,
-2025
-]
-},
-{
-"id": "aqa-8668",
-"board": "aqa",
-"qualification": "GCSE",
-"subject": "German",
-"code": "8668",
-"level": "gcse",
-"url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes",
-"papers": 45,
-"files": 131,
 "years": [
 2020,
 2025
@@ -1650,21 +1620,6 @@
 "papers": 6,
 "files": 14,
 "years": []
-},
-{
-"id": "aqa-8698",
-"board": "aqa",
-"qualification": "GCSE",
-"subject": "Spanish",
-"code": "8698",
-"level": "gcse",
-"url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes",
-"papers": 42,
-"files": 134,
-"years": [
-2020,
-2025
-]
 },
 {
 "id": "aqa-8382",
@@ -7749,8 +7704,8 @@
 "code": "1EN0",
 "level": "gcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 30,
-"files": 99,
+"papers": 32,
+"files": 106,
 "years": [
 2017,
 2025
@@ -7764,8 +7719,8 @@
 "code": "1EN2",
 "level": "gcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 15,
-"files": 47,
+"papers": 17,
+"files": 54,
 "years": [
 2022,
 2025
@@ -7929,8 +7884,8 @@
 "code": "1MA1",
 "level": "gcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 66,
-"files": 208,
+"papers": 72,
+"files": 226,
 "years": [
 2017,
 2025
@@ -8139,8 +8094,8 @@
 "code": "4AC1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 36,
-"files": 105,
+"papers": 38,
+"files": 111,
 "years": [
 2019,
 2025
@@ -8154,8 +8109,8 @@
 "code": "4AA1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 27,
-"files": 70,
+"papers": 29,
+"files": 76,
 "years": [
 2019,
 2025
@@ -8184,8 +8139,8 @@
 "code": "4BA0",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 12,
-"files": 34,
+"papers": 13,
+"files": 37,
 "years": [
 2019,
 2025
@@ -8229,8 +8184,8 @@
 "code": "4BI1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 48,
-"files": 143,
+"papers": 50,
+"files": 149,
 "years": [
 2019,
 2025
@@ -8244,8 +8199,8 @@
 "code": "4BS1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 31,
-"files": 91,
+"papers": 33,
+"files": 97,
 "years": [
 2019,
 2025
@@ -8259,8 +8214,8 @@
 "code": "4CH1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 48,
-"files": 141,
+"papers": 50,
+"files": 147,
 "years": [
 2019,
 2025
@@ -8274,8 +8229,8 @@
 "code": "4CN1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 32,
-"files": 100,
+"papers": 34,
+"files": 107,
 "years": [
 2019,
 2025
@@ -8304,8 +8259,8 @@
 "code": "4CM1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 34,
-"files": 101,
+"papers": 36,
+"files": 107,
 "years": [
 2019,
 2025
@@ -8334,8 +8289,8 @@
 "code": "4EC1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 40,
-"files": 117,
+"papers": 42,
+"files": 123,
 "years": [
 2019,
 2025
@@ -8364,8 +8319,8 @@
 "code": "4EA1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 52,
-"files": 174,
+"papers": 54,
+"files": 182,
 "years": [
 2018,
 2025
@@ -8379,8 +8334,8 @@
 "code": "4EB1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 26,
-"files": 86,
+"papers": 27,
+"files": 90,
 "years": [
 2018,
 2025
@@ -8394,8 +8349,8 @@
 "code": "4ET1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 52,
-"files": 172,
+"papers": 54,
+"files": 179,
 "years": [
 2018,
 2025
@@ -8409,8 +8364,8 @@
 "code": "4FR1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 30,
-"files": 91,
+"papers": 32,
+"files": 98,
 "years": [
 2019,
 2025
@@ -8424,8 +8379,8 @@
 "code": "4PM1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 44,
-"files": 129,
+"papers": 46,
+"files": 135,
 "years": [
 2019,
 2025
@@ -8439,8 +8394,8 @@
 "code": "4GE1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 32,
-"files": 93,
+"papers": 34,
+"files": 99,
 "years": [
 2019,
 2025
@@ -8514,8 +8469,8 @@
 "code": "4HI1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 41,
-"files": 116,
+"papers": 43,
+"files": 122,
 "years": [
 2019,
 2025
@@ -8529,8 +8484,8 @@
 "code": "4HB1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 38,
-"files": 112,
+"papers": 40,
+"files": 118,
 "years": [
 2019,
 2025
@@ -8544,8 +8499,8 @@
 "code": "4IT1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 27,
-"files": 76,
+"papers": 29,
+"files": 82,
 "years": [
 2019,
 2025
@@ -8574,8 +8529,8 @@
 "code": "4MA1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 113,
-"files": 334,
+"papers": 117,
+"files": 346,
 "years": [
 2018,
 2025
@@ -8589,8 +8544,8 @@
 "code": "4MB1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 52,
-"files": 157,
+"papers": 54,
+"files": 163,
 "years": [
 2018,
 2025
@@ -8619,8 +8574,8 @@
 "code": "4PH1",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 49,
-"files": 144,
+"papers": 51,
+"files": 150,
 "years": [
 2019,
 2025
@@ -8649,8 +8604,8 @@
 "code": "4SD0",
 "level": "igcse",
 "url": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
-"papers": 66,
-"files": 187,
+"papers": 69,
+"files": 196,
 "years": [
 2019,
 2025
