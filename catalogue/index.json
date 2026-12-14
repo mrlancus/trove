@@ -1,6 +1,6 @@
 {
 "v": 2,
-"updated": "2026-12-07",
+"updated": "2026-12-14",
 "note": "Facts and links only, from each board's own site. Built by scripts/catalogue/build.py.",
 "boards": [
 {
@@ -1113,8 +1113,8 @@
 "code": "8461",
 "level": "gcse",
 "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes",
-"papers": 29,
-"files": 82,
+"papers": 30,
+"files": 83,
 "years": [
 2018,
 2025
@@ -4539,8 +4539,8 @@
 "code": "C700",
 "level": "gcse",
 "url": "https://www.eduqas.co.uk/qualifications/english-language-gcse/",
-"papers": 46,
-"files": 90,
+"papers": 48,
+"files": 96,
 "years": [
 2017,
 2025
@@ -4689,8 +4689,8 @@
 "code": "C300",
 "level": "gcse",
 "url": "https://www.eduqas.co.uk/qualifications/mathematics-gcse/",
-"papers": 64,
-"files": 140,
+"papers": 68,
+"files": 152,
 "years": [
 2017,
 2025
@@ -9894,8 +9894,8 @@
 "code": "3700",
 "level": "gcse",
 "url": "https://www.wjec.co.uk/qualifications/english-language-gcse-legacy/",
-"papers": 50,
-"files": 100,
+"papers": 52,
+"files": 106,
 "years": [
 2017,
 2025
@@ -10044,8 +10044,8 @@
 "code": "3300",
 "level": "gcse",
 "url": "https://www.wjec.co.uk/qualifications/mathematics-gcse-legacy/",
-"papers": 161,
-"files": 282,
+"papers": 167,
+"files": 294,
 "years": [
 2016,
 2025
@@ -10059,8 +10059,8 @@
 "code": "3310",
 "level": "gcse",
 "url": "https://www.wjec.co.uk/qualifications/mathematics-gcse-legacy/",
-"papers": 40,
-"files": 113,
+"papers": 46,
+"files": 125,
 "years": [
 2016,
 2025
