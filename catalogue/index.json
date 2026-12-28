@@ -1,6 +1,6 @@
 {
 "v": 2,
-"updated": "2026-12-14",
+"updated": "2026-12-28",
 "note": "Facts and links only, from each board's own site. Built by scripts/catalogue/build.py.",
 "boards": [
 {
@@ -2965,10 +2965,10 @@
 "level": "igcse",
 "url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-french-foreign-language-0520/",
 "papers": 12,
-"files": 23,
+"files": 26,
 "years": [
 2021,
-2028
+2029
 ]
 },
 {
